@@ -1,0 +1,22 @@
+[
+  {
+    "query": "What is Law 1 of the 48 Laws of Power?",
+    "expected_keywords": ["Never Outshine the Master"],
+    "expected_source": "laws.txt"
+  },
+  {
+    "query": "What is doublethink?",
+    "expected_keywords": ["simultaneously", "accept"],
+    "expected_source": "1984.txt"
+  },
+  {
+    "query": "What is the lesson of Law 15?",
+    "expected_keywords": ["crush"],
+    "expected_source": "laws.txt"
+  },
+  {
+    "query": "Who is the pig in Animal Farm and what does he represent?",
+    "expected_keywords": ["Napoleon"],
+    "expected_source": "animal_farm.txt"
+  }
+]   

@@ -1,0 +1,7 @@
+config.py
+chroma_db/
+__pycache__/
+*.pyc
+kb/
+debug.py
+pdf2txt.py   
